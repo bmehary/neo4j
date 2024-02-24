@@ -1,29 +1,31 @@
 # README #
 
-This README would normally document whatever steps are necessary to get your application up and running.
+Neo4j example container for testing.  
 
-### What is this repository for? ###
+To connect: http://localhost:7474/browser/
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+### Launch movie-graph guide
 
-### How do I get set up? ###
+`
+:play movie-graph
+`
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+### Cypher Query get all nodes
 
-### Contribution guidelines ###
+`
+match (n) return n
+`
 
-* Writing tests
-* Code review
-* Other guidelines
+### Docker commands
+`
+docker-compose up -d
+`
 
-### Who do I talk to? ###
+`
+docker-compose down
+`
 
-* Repo owner or admin
-* Other community or team contact
+## Docs
+[Setup Guide](https://neo4j.com/docs/operations-manual/current/docker/introduction/)
+
+[Mounting volumnes](https://neo4j.com/docs/operations-manual/current/docker/mounting-volumes/)
