@@ -10,6 +10,12 @@ To connect: http://localhost:7474/browser/
 :play movie-graph
 `
 
+### Launch training exercises
+
+`
+:play 4.0-intro-neo4j-exercises
+`
+
 ### Cypher Query get all nodes
 
 `
