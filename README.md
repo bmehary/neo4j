@@ -8,6 +8,9 @@ To connect: http://localhost:7474/browser/
 
 `
 :play movie-graph
+`\
+`
+:play 4.0-neo4j-modeling-exercises
 `
 
 ### Launch training exercises
