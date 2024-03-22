@@ -8,15 +8,21 @@ To connect: http://localhost:7474/browser/
 
 `
 :play movie-graph
-`\
 `
-:play 4.0-neo4j-modeling-exercises
-`
+
 
 ### Launch training exercises
 
 `
 :play 4.0-intro-neo4j-exercises
+`
+
+`
+:play 4.0-neo4j-modeling-exercises
+`
+
+`
+:play 4.0-query-tuning-exercises
 `
 
 ### Cypher Query get all nodes
